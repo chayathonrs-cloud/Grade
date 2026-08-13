@@ -1,0 +1,6 @@
+{
+  "name": "ระบบบันทึกคะแนนและตัดเกรดนักเรียน",
+  "description": "ระบบบันทึกคะแนนและตัดเกรดรายวิชาสำหรับครูผู้สอน พร้อม Dashboard สรุปผล รายงาน และกราฟวิเคราะห์",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
